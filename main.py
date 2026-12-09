@@ -28,7 +28,7 @@ How the line was chosen
 -----------------------
 Ten candidate lines were duelled pairwise, both orders, against the
 three real public entries from the competition feed (a wedding toast,
-a boss walking in, a toddler on a video call), 60 valid games in
+a boss walking in, a toddler on a video call), 59 valid games in
 total, judged with the brief from RULES.txt verbatim by a free
 DeepSeek model standing in for the named judge (z-ai/glm-5.3-flash),
 which is unreachable at $0 (OpenRouter returns 402). This line won
